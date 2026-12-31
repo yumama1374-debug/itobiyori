@@ -20,7 +20,14 @@ function openCraftGallery(i){
   element('p','craft-date','ブログ掲載：'+entry.date,details);
   const blog=element('a','craft-blog','制作日記を読む ↗',details);blog.href=entry.blog;blog.target='_blank';blog.rel='noopener noreferrer';blog.setAttribute('aria-label',entry.title+'の制作日記を読む（新しいタブ）');
  }
- element('p','craft-note','写真はタップすると拡大できます。こちらは作品展示室です。販売用の図案・作業図は公開していません。',gallery);
+ const note=element('p','craft-note','写真はタップすると拡大できます。',gallery);
+ element('br','',null,note);
+ element('span','','図案の販売については、minneの糸日和商店をご覧ください。',note);
+ element('br','',null,note);
+ const shop=element('a','craft-blog','糸日和商店へ（minne）↗',note);
+ shop.href='https://minne.com/@itobiyori-s';
+ shop.target='_blank';shop.rel='noopener noreferrer';
+ shop.setAttribute('aria-label','糸日和商店をminneで見る（新しいタブ）');
  const back=element('button','choice','地図へ戻る',parent);back.type='button';back.onclick=()=>{visit(4);const map=document.getElementById('map');map.tabIndex=-1;map.focus()};
  heading.focus({preventScroll:true});gallery.scrollIntoView({block:'nearest',behavior:'auto'});return true;
 }
