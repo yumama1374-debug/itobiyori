@@ -116,5 +116,41 @@ window.ITOBIYORI_COMICS = [
       ],
       "accent": "#7d7953"
     }
+  },
+  {
+    "number": 14,
+    "title": "手のかかる部下",
+    "image": "comic/014.jpg",
+    "cover": {
+      "view": [
+        405,
+        908,
+        335,
+        270
+      ],
+      "size": [
+        1168,
+        1296
+      ],
+      "accent": "#986c58"
+    }
+  },
+  {
+    "number": 15,
+    "title": "生存確認",
+    "image": "comic/015.jpg",
+    "cover": {
+      "view": [
+        520,
+        84,
+        425,
+        266
+      ],
+      "size": [
+        1168,
+        1296
+      ],
+      "accent": "#8a835b"
+    }
   }
 ];
