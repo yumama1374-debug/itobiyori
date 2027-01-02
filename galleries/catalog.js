@@ -11,5 +11,7 @@ window.ITOBIYORI_GALLERIES={
   3:{title:'刺し子課',subtitle:'針目で描く、糸日和の物語。',intro:'白い布にひと針ずつ描いた風景。完成作品や試作の写真をご覧ください。',accent:'sashiko',entries:[
     {title:'羊の刺し子',status:'展示作品',date:'2026年12月8日',image:'galleries/sashiko-sheep.jpg',alt:'雪の中に羊がいる刺し子ふきんの壁飾り',description:'絵本の一場面のような、冬の羊さんたち。',blog:'https://itobiyori.hatenablog.com/entry/2026/12/08/153403'},
     {title:'糸日和城と遠い山並',status:'刺し上がり',date:'2026年12月8日',image:'galleries/sashiko-castle.jpg',alt:'お城と遠い山、花が描かれた刺し子作品',description:'「糸日和のある風景」シリーズから。写真は水通し前の一枚です。',blog:'https://itobiyori.hatenablog.com/entry/2026/12/08/153403'},
-    {title:'コーヒーの香りと猫',status:'試作',date:'2026年12月10日',image:'galleries/sashiko-cat.jpg',alt:'コーヒーカップと眠る猫を刺した布のコースター試作',description:'珈琲の香りが漂うような、眠る猫のコースター試作。',blog:'https://itobiyori.hatenablog.com/entry/2026/12/10/123145'}]}
+    {title:'コーヒーの香りと猫',status:'試作',date:'2026年12月10日',image:'galleries/sashiko-cat.jpg',alt:'コーヒーカップと眠る猫を刺した布のコースター試作',description:'珈琲の香りが漂うような、眠る猫のコースター試作。',blog:'https://itobiyori.hatenablog.com/entry/2026/12/10/123145'}]},
+  weave:{title:'手織りの作品展示室',subtitle:'糸が交差して生まれる、ひとつだけの布。',intro:'糸や色の組み合わせを楽しんだ、一点ものの手織りを紹介します。',accent:'weave',entries:[
+    {title:'チェックの手織りマット',status:'完成・使用中',date:'2026年12月31日',image:'galleries/weave-check-mat.jpg',alt:'黄色、緑、茶色などの糸を交差させたチェック柄の手織りマット',description:'以前織ったマットに花を飾って。色と糸の表情が暮らしを彩ります。写真は作品部分を中心にトリミングしています。',blog:'https://itobiyori.hatenablog.com/entry/2026/12/31/132916'}]}
 };
